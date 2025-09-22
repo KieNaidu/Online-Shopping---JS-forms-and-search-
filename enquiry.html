@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry form</title>
+    <link rel="stylesheet" href="css/form.css">
+</head>
+
+<body>
+
+    <a href="index.html">Home</a> |
+    <a href="products.html">Products</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="enquiry.html">Enquiry</a>
+    
+        <h1>Make an Enquiry</h1>
+
+        <form id="enquiryForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="type">Type of Enquiry:</label>
+            <select id="type" name="type" required>
+                <option value="">-- Select an option --</option>
+                <option value="services">Services</option>
+                <option value="products">Products</option>
+                <option value="volunteer">Volunteer</option>
+                <option value="sponsor">Sponsor</option>
+            </select>
+
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Submit Enquiry</button>
+        </form>
+
+        <div id="response"></div>
+
+        <script src="js/enquiry.js"></script>
+</body>
+
+</html>
